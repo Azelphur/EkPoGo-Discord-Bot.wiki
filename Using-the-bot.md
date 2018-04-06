@@ -29,7 +29,7 @@ Look for the raid ID, it's right at the bottom of the raid announcement. Once yo
 
 # Advanced usage
 ### Creating a raid signup for a raid far in the future (like an EX raid)
-It's actually the same as creating a normal raid, with the difference that you specify the full date and time, in quotes, as the start time. For example `!raid "2018-03-01 14:45" Mewtwo Westbrook Shelter`
+It's actually the same as creating a normal raid, with the difference that you specify the full date and time, in quotes, as the start time. For example `!raid "2018-03-28 14:45" Mewtwo Westbrook Shelter`
 
 ### I want to be really specific about the raid start time
 You can modify a raids start time with the [!raidstart](#raidstart) command
